@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # Moment of Honor Content
 
 [![Validate content](https://github.com/ChernegaSergiy/moment-of-honor-content/actions/workflows/validate.yml/badge.svg)](https://github.com/ChernegaSergiy/moment-of-honor-content/actions/workflows/validate.yml)
